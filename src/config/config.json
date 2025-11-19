@@ -1,0 +1,27 @@
+{
+  "development": {
+    "username": "root",
+    "password": "",
+    "database": "jwt",
+    "host": "127.0.0.1",
+    "dialect": "mysql", 
+    "define":{
+      "freezeTableName": true
+    }, 
+    "logging": false
+  },
+  "test": {
+    "username": "root",
+    "password": "null",
+    "database": "jwt_test",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "production": {
+    "username": "root",
+    "password": "null",
+    "database": "jwt_prod",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  }
+}
